@@ -57,4 +57,4 @@
   </a>
 </p>
 
-![Snake animation](https://raw.githubusercontent.com/WALDECITY/WALDECITY/output/github-contribution-grid-snake-dark.svg)
+[![Generate Snake](https://github.com/WALDECITY/WALDECITY/actions/workflows/snake.yml/badge.svg)](https://github.com/WALDECITY/WALDECITY/actions/workflows/snake.yml)
